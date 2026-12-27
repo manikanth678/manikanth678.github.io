@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Manikanth Emmidi | Portfolio</title>
+<meta name="claude:search" content="Manikanth Emmidi’s one-page portfolio with an intro, AI projects, skills, education, achievements and contact links. It has a clean layout with light and dark modes.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=Figtree:wght@400;600&display=swap">
+<style>
+:root{--bg:#000;--ink:#ececf1;--mute:#a9a9b6;--line:#2a2a33;--accent:#8fc7ff;--soft:#15151b;--gold:#b77bff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:dark}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 64px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Figtree,system-ui,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+.wrap{max-width:920px;margin:auto;padding:0 20px}
+a{color:var(--accent)}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.15;margin:0}
+h1{font-size:clamp(2.5rem,7vw,4rem);letter-spacing:-.02em}
+h2{font-size:2.1rem;margin-bottom:24px}
+h3{font-size:1.45rem}
+nav{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);border-bottom:1px solid var(--line);z-index:9}
+nav .wrap{display:flex;gap:18px;overflow-x:auto;white-space:nowrap;padding-block:12px}
+nav a{color:var(--ink);text-decoration:none}
+nav a:first-child{font-weight:600;margin-right:auto}
+section{padding:56px 0;border-bottom:1px solid var(--line)}
+h2,h3{width:fit-content}
+nav a,.btn,.skills li,article a{transition:color .2s,background-color .2s,transform .2s}
+nav a:hover{color:var(--accent)}
+.btn:hover,.skills li:hover{transform:translateY(-2px);background:var(--soft);color:var(--ink)}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+.hero{display:flex;gap:40px;align-items:center;flex-wrap:wrap-reverse}
+.hero>div:first-child{flex:1 1 420px}
+.photo{width:220px;height:220px;border-radius:50%;background:var(--soft);display:grid;place-items:center;color:var(--mute);overflow:hidden}
+.photo img{width:100%;height:100%;object-fit:cover}
+.btn{display:inline-block;padding:10px 20px;border:1.5px solid var(--accent);border-radius:8px;text-decoration:none;font-weight:600;margin:0 8px 8px 0}
+.btn.main{background:var(--accent);color:var(--bg)}
+.stats{display:flex;flex-wrap:wrap;gap:12px 40px;margin-top:32px;color:var(--mute)}
+.stats b{display:block;font-size:1.6rem;color:var(--ink)}
+.muted{color:var(--mute);margin:4px 0}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:28px}
+.skills h3{margin-bottom:10px;font-size:1.25rem}
+.skills ul{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
+.skills li{border:1px solid var(--line);border-radius:999px;padding:4px 12px;font-size:.92rem}
+.zoom{display:block;width:100%;padding:0;background:none;overflow:hidden;border-radius:12px;border:1px solid var(--line);cursor:zoom-in}
+.zoom img{display:block;width:100%}
+.full{padding:0;border:0;background:none;max-width:96vw;max-height:92vh;cursor:zoom-out}
+.full img{display:block;max-width:96vw;max-height:92vh}
+.full::backdrop{background:rgba(5,10,20,.9)}
+.grid{display:grid;gap:48px}
+.media{display:grid;grid-template-columns:1.2fr 1fr;gap:32px;align-items:center}
+.media video{width:100%;border:1px solid var(--line);border-radius:12px}
+@media(max-width:700px){.media{grid-template-columns:1fr;gap:16px}}
+.shot{aspect-ratio:16/9;background:var(--soft);border-radius:10px;display:grid;place-items:center;color:var(--mute);margin-bottom:12px}
+dl{display:grid;grid-template-columns:150px 1fr;gap:12px;margin:0}
+dt{font-weight:600}dd{margin:0}
+@media(max-width:520px){dl{grid-template-columns:1fr;gap:2px}dd{margin-bottom:12px}}
+a:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{overflow-x:clip}
+main h1,main h2,main h3,main p,main li,nav a,.btn,article a{transition:transform .25s,color .25s,background-color .25s;transform-origin:left center}
+main h1:hover,main h2:hover,main h3:hover{transform:scale(1.07);color:var(--gold)}
+main p:hover,main li:hover{transform:scale(1.03);color:var(--gold)}
+main p:hover b{color:var(--gold)}
+a{text-decoration:none}
+a:hover,a:focus-visible{text-decoration:underline;text-underline-offset:4px}
+nav a:hover,article a:hover,.btn:hover,.skills li:hover{display:inline-block;transform:scale(1.1);transform-origin:center;color:var(--gold);border-color:var(--gold);background-color:var(--soft)}
+.spark{position:fixed;width:14px;height:14px;margin:-7px;pointer-events:none;z-index:20;background:#b77bff;filter:drop-shadow(0 0 6px #8b3dff);clip-path:polygon(50% 0,61% 39%,100% 50%,61% 61%,50% 100%,39% 61%,0 50%,39% 39%)}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><a href="#home">Manikanth Emmidi</a><a href="#about">About</a><a href="#projects">Projects</a><a href="#stack">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a></div></nav>
+<main class="wrap">
+<section id="home">
+  <h1>Hi, I’m Manikanth.</h1>
+  <p>I’m a Computer Science and Engineering student at Osmania University who enjoys building AI applications. I work with Python, LLMs and retrieval-augmented generation (RAG), and I built the OUCE PYQ Portal, which gives students access to previous exam papers. I’m looking for an AI engineer internship where I can keep learning and build useful things.</p>
+  <a class="btn" href="https://github.com/manikanth678">GitHub</a><a class="btn" href="https://www.linkedin.com/in/manikanthe">LinkedIn</a><a class="btn cv" href="resume.pdf" download="Manikanth_Emmidi_Resume.pdf">Download resume</a>
+</section>
+<section id="about">
+  <h2>About me</h2>
+  <p>Every exam season starts with the same hunt: where is last year’s paper? I’d rather build the answer than keep searching for it. That is how I like to work: take a messy, everyday problem and turn it into something people can click and use.</p>
+  <p>I’m studying Computer Science and Engineering at Osmania University, and my curiosity keeps pulling me towards AI: search that understands meaning, chatbots that answer from real sources, and models that have to prove they work.</p>
+</section>
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="grid">
+    <article class="media"><video src="pyq-demo.webm" autoplay loop muted playsinline controls aria-label="Screen recording of the PYQ Portal"></video><div><h3>OUCE PYQ Portal</h3><p>An open-source question paper portal with 1,300+ visits, organised by branch, semester, subject and year. I’m now developing an in-browser semantic search chatbot for it that needs no backend or database.</p><p>I built and maintain it, so past papers are easy to find.</p><p class="muted">BGE-small-en-v1.5, semantic search</p><a href="https://pyq-portal.oucepyqs.workers.dev/" target="_blank" rel="noopener">Live site</a> &nbsp; <a href="https://github.com/manikanth678">GitHub profile</a></div></article>
+    <article><h3>MarketMind (in progress)</h3><p>A market research terminal for US, China and India stocks, with interactive charts and a FastAPI backend for quotes, news and screening. The web interface currently shows demo data, and the AI chat with retrieval-augmented generation is the next step.</p><p>I’m building it to bring research on these three markets into one place.</p><p class="muted">JavaScript, TradingView Lightweight Charts, Python, FastAPI</p><a href="https://github.com/manikanth678/AI-powered-Global-Stock-Business-Intelligence-Chatbot">View code</a></article>
+    <article class="media"><button class="zoom" type="button" aria-label="View the full map"><img src="flood-dashboard.png" alt="Dashboard map of the Trishuli flood area showing settlements, hospitals and road breaks"></button><div><h3>Trishuli Flood Damage Mapping</h3><p>Assesses damage after the August 2026 Trishuli flash flood in Nepal, using free Sentinel-1 radar imagery, elevation data and OpenStreetMap to map surface change and exposed roads, bridges and buildings. Its change map is not a validated flood extent.</p><p>In the team, I worked on change detection, the U-Net model and validation.</p><p class="muted">Python, Sentinel-1 SAR, SNAP, OpenStreetMap</p><a href="https://github.com/manikanth678/trishuli-flood-mapping">View code</a></div></article>
+  </div>
+</section>
+<section id="stack">
+  <h2>Skills</h2>
+  <div class="skills">
+    <div><h3>Languages</h3><ul><li>Python</li><li>C++</li><li>SQL</li><li>JavaScript</li></ul></div>
+    <div><h3>AI and ML</h3><ul><li>NumPy</li><li>Pandas</li><li>Scikit-learn</li><li>TensorFlow</li><li>PyTorch</li><li>Hugging Face Transformers</li></ul></div>
+    <div><h3>Generative AI</h3><ul><li>LLMs</li><li>Prompt engineering</li><li>RAG</li><li>Embeddings</li><li>Vector databases</li><li>LangChain</li><li>Fine-tuning</li></ul></div>
+    <div><h3>Tools</h3><ul><li>Git</li><li>GitHub</li><li>Linux</li><li>Docker</li><li>Jupyter</li><li>Google Colab</li><li>FastAPI</li></ul></div>
+    <div><h3>Core concepts</h3><ul><li>Data structures and algorithms</li><li>Machine learning</li><li>Deep learning</li><li>NLP</li><li>Transformers</li><li>REST APIs</li><li>Databases</li></ul></div>
+  </div>
+</section>
+<section id="education">
+  <h2>Education</h2>
+  <h3>B.E. in Computer Science and Engineering</h3>
+  <p class="muted">University College of Engineering, Osmania University, Hyderabad. Expected May 2028. CGPA 9.01/10.</p>
+  <p><b>Relevant coursework:</b> Data Structures and Algorithms (C++), Linear Algebra, Probability and Statistics, Machine Learning, Artificial Intelligence, Deep Learning.</p>
+  <h2 style="margin-top:40px">Achievements</h2>
+  <ul>
+    <li>Amazon ML Challenge 2026: rank 2,800 of 10,000 teams, validation F1-score 0.9242</li>
+    <li>Multimodal AI Hackathon 2026, KamandPrompt, IIT Mandi: participant</li>
+    <li>Google Developer Groups certification</li>
+  </ul>
+</section>
+<section id="contact">
+  <p>Thank you for taking the time to view my portfolio. I’m open to AI engineer internships, and I would be grateful for the opportunity to hear from you.</p>
+  <a class="btn main" href="mailto:emmidimanikanth@gmail.com">Email me</a>
+  <p class="muted">© 2026 Manikanth Emmidi</p>
+</section>
+</main>
+<script>
+(async()=>{
+  const d = window.claude ? await window.claude.use("downloads") : null;
+  if(!d) return;
+  document.querySelector(".cv").addEventListener("click", async e=>{
+    e.preventDefault();
+    try{
+      const data = await (await fetch("resume.pdf")).blob();
+      await d.save({filename:"Manikanth_Emmidi_Resume.pdf", data});
+    }catch(err){}
+  });
+})();
+</script>
+<dialog class="full" aria-label="Full map. Click to close"><img src="flood-dashboard.png" alt="Full Trishuli flood dashboard map"></dialog>
+<script>
+{const f=document.querySelector(".full");
+document.querySelector(".zoom").addEventListener("click",()=>f.showModal());
+f.addEventListener("click",()=>f.close());}
+</script>
+<script>
+{const calm=matchMedia("(prefers-reduced-motion: reduce)");
+let last=0;
+function spark(x,y,n){
+  if(calm.matches) return;
+  for(let i=0;i<n;i++){
+    const s=document.createElement("i");
+    s.className="spark";
+    s.style.left=x+"px";s.style.top=y+"px";
+    document.body.append(s);
+    const a=Math.random()*6.283,d=20+Math.random()*45,size=.4+Math.random();
+    s.animate([{transform:`scale(${size})`,opacity:1},{transform:`translate(${Math.cos(a)*d}px,${Math.sin(a)*d+20}px) scale(0) rotate(180deg)`,opacity:0}],{duration:500+Math.random()*400,easing:"ease-out"}).onfinish=()=>s.remove();
+  }
+}
+addEventListener("pointermove",e=>{
+  const now=performance.now();
+  if(now-last<45||!e.target.closest("h1,h2,h3,p,li,a,.btn")) return;
+  last=now;spark(e.clientX,e.clientY,3);
+});
+addEventListener("pointerdown",e=>spark(e.clientX,e.clientY,16));}
+</script>
+</body>
+</html>
